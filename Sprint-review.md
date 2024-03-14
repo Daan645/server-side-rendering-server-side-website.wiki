@@ -2,6 +2,8 @@
 
 De sprintreview ging erg goed de opdracht gever was tevreden met wat ik tot nu toe heb gebouwd. Hij was erg positief over hoe ver ik was en over mijn familie overzichtpagina. Ik heb samen met hem door de site gescrolld en heb hier nog feedback op ontvangen. Ook heb ik hier nog op door gevraagd zodat ik weet wat ik hiermee moet doen.
 
+## Vragen, feedback en oplossingen
+
 - Home veranderen in welkoms pagina
 Vraag: Wat is het verschil tussen een home en een welkomspagina en hoe zou jij dit graag zien?
 
